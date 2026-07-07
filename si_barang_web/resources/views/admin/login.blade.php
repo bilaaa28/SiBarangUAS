@@ -128,7 +128,7 @@
                 @enderror
             </div>
 
-            <button type="submit" class="btn-submit">Masuk</button>
+            <button type="submit" class="btn-submit">Masuk sistem</button>
         </form>
     </div>
 </body>
